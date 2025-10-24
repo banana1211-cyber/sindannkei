@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MONEY ARCHETYPE TEST - 金運波動診断</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- ウェルカム画面 -->
+        <div class="welcome-screen" id="welcomeScreen">
+            <h1 class="sparkle">✦ MONEY ARCHETYPE TEST ✦</h1>
+            <div class="subtitle">金運波動診断</div>
+            <div class="description">
+                <p>日常の何気ない選択やお金に対する価値観から、</p>
+                <p>あなたの"金運波動タイプ"を診断します。</p>
+                <br>
+                <p>金脈を生み出す「思考・感情・行動パターン」を8タイプに分類。</p>
+                <p>あなたの金運の源泉、避けるべきお金の罠、</p>
+                <p>金脈を呼び込む行動指針まで全て明らかになります。</p>
+                <br>
+                <p style="color: #ffd700;">全12問 | 所要時間約3分</p>
+            </div>
+            <button class="start-button" onclick="startTest()">診断を始める</button>
+        </div>
+
+        <!-- 質問画面 -->
+        <div class="question-screen" id="questionScreen">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <div class="question-number" id="questionNumber"></div>
+            <div class="question-text" id="questionText"></div>
+            <div class="options" id="options"></div>
+        </div>
+
+        <!-- 結果画面 -->
+        <div class="result-screen" id="resultScreen">
+            <h1 class="sparkle">✦ 診断結果 ✦</h1>
+            <div class="result-type" id="resultType"></div>
+            <div class="result-subtitle" id="resultSubtitle"></div>
+            
+            <div class="wave-level">
+                <div class="wave-level-text" id="waveLevel"></div>
+                <div style="color: #b8c6db; margin-top: 10px;" id="waveLevelDesc"></div>
+            </div>
+
+            <div class="fortune-frame">
+                <div class="fortune-section">
+                    <div class="fortune-title">金運の源泉</div>
+                    <div class="fortune-content" id="fortuneSource"></div>
+                </div>
+
+                <div class="fortune-section">
+                    <div class="fortune-title">引き寄せるお金の流れ</div>
+                    <div class="fortune-content" id="moneyFlow"></div>
+                </div>
+
+                <div class="fortune-section">
+                    <div class="fortune-title">陥りやすい金運ブロック</div>
+                    <div class="fortune-content" id="moneyBlock"></div>
+                </div>
+
+                <div class="fortune-section">
+                    <div class="fortune-title">金脈を開くための行動指針</div>
+                    <div class="fortune-content">
+                        <ul class="action-list" id="actionList"></ul>
+                    </div>
+                </div>
+            </div>
+
+            <button class="restart-button" onclick="restartTest()">もう一度診断する</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
